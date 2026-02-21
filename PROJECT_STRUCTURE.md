@@ -1,4 +1,4 @@
-# Save Sage Spices: Project Structure Guide
+# Crave Save Spices: Project Structure Guide
 
 Welcome to your project! This guide explains what every folder and file does. This project uses **Next.js** (a React framework) for the frontend, and a **FastAPI (Python)** backend.
 

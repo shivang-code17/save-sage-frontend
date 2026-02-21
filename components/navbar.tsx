@@ -58,7 +58,7 @@ export function Navbar() {
           href="/"
           className="font-serif text-2xl font-semibold tracking-widest text-spice-dark"
         >
-          ROOTED
+          CRAVE SAVE
         </Link>
 
         {/* Center: Navigation Links (Desktop) */}

@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 const _playfairDisplay = Playfair_Display({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: 'Rooted Spices | Premium Artisanal Indian Spices',
+  title: 'Crave Save Spices | Use Less than regular spices',
   description: 'Discover the authentic flavors of India with our organically sourced, hand-selected artisanal spices. Farm to table purity.',
   generator: 'v0.app',
   icons: {

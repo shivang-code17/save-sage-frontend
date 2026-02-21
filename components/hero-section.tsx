@@ -33,7 +33,7 @@ export function HeroSection() {
 
           {/* Brand Name */}
           <h1 className="font-serif text-5xl font-semibold tracking-wide text-spice-cream md:text-7xl lg:text-8xl">
-            <span className="block text-balance">Rooted Spices</span>
+            <span className="block text-balance">Crave Save Spices</span>
           </h1>
 
           {/* Tagline */}
@@ -43,14 +43,14 @@ export function HeroSection() {
 
           {/* Subtitle */}
           <p className="mx-auto mt-8 max-w-2xl font-sans text-base leading-relaxed text-spice-cream/80 md:text-lg">
-            Organically sourced from small family farms across India. 
-            Hand-selected, stone-ground, and delivered fresh to preserve 
+            Organically sourced from small family farms across India.
+            Hand-selected, stone-ground, and delivered fresh to preserve
             the authentic flavors and aromas of the subcontinent.
           </p>
 
           {/* CTA Button */}
           <div className="mt-12">
-            <Button 
+            <Button
               asChild
               size="lg"
               className="group relative overflow-hidden rounded-none border-2 border-spice-turmeric bg-spice-turmeric px-10 py-6 font-sans text-base font-medium uppercase tracking-[0.2em] text-spice-dark transition-all duration-300 hover:bg-transparent hover:text-spice-turmeric"

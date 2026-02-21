@@ -36,29 +36,29 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
           {/* Brand Column */}
           <div className="lg:col-span-2">
-            <Link 
-              href="/" 
+            <Link
+              href="/"
               className="font-serif text-3xl font-semibold tracking-widest text-spice-cream"
             >
-              ROOTED
+              CRAVE SAVE
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-spice-cream/70">
-              Bringing the authentic flavors of India to your kitchen. 
-              Our spices are ethically sourced directly from family farms, 
+              Bringing the authentic flavors of India to your kitchen.
+              Our spices are ethically sourced directly from family farms,
               ensuring purity and supporting sustainable agriculture.
             </p>
-            
+
             {/* Contact Info */}
             <div className="mt-6 flex flex-col gap-3">
-              <a 
-                href="mailto:hello@rootedspices.com" 
+              <a
+                href="mailto:hello@savesagespices.com"
                 className="flex items-center gap-2 text-sm text-spice-cream/70 transition-colors hover:text-spice-turmeric"
               >
                 <Mail className="h-4 w-4" strokeWidth={1.5} />
-                hello@rootedspices.com
+                hello@savesagespices.com
               </a>
-              <a 
-                href="tel:+911234567890" 
+              <a
+                href="tel:+911234567890"
                 className="flex items-center gap-2 text-sm text-spice-cream/70 transition-colors hover:text-spice-turmeric"
               >
                 <Phone className="h-4 w-4" strokeWidth={1.5} />
@@ -145,13 +145,13 @@ export function Footer() {
           </div>
         </div>
 
-        </div>
+      </div>
 
       {/* Bottom Bar */}
       <div className="border-t border-spice-cream/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-6 py-6 md:flex-row md:justify-between">
           <p className="text-xs text-spice-cream/50">
-            {new Date().getFullYear()} Rooted Spices. All rights reserved.
+            {new Date().getFullYear()} Crave Save Spices. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link

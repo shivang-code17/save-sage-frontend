@@ -1,5 +1,5 @@
 /**
- * Central API client for the Save Sage Spices FastAPI backend.
+ * Central API client for the Crave Save Spices FastAPI backend.
  * All calls go to http://localhost:8000 (FastAPI).
  */
 
